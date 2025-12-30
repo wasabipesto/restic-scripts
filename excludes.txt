@@ -19,6 +19,7 @@
 */api.launchpad.net/cache
 */readarr/cache.db
 */PubSubHubbub
+*/Retry-After
 */postgres_data
 
 # large models
