@@ -20,6 +20,9 @@
 */readarr/cache.db
 */PubSubHubbub
 */postgres_data
+/opt/mosquitto/config/passwd*
+*/mosquitto.db
+*/mosquitto.log
 
 # large models
 /opt/stable-diffusion-webui/models
